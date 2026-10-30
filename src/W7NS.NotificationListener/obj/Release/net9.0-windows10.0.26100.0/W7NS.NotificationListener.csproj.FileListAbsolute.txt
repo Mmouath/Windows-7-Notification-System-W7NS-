@@ -1,0 +1,11 @@
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\bin\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.deps.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\bin\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\bin\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.AssemblyInfoInputs.cache
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.AssemblyInfo.cs
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.csproj.CoreCompileInputs.cache
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\refint\W7NS.NotificationListener.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\W7NS.NotificationListener.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.NotificationListener\obj\Release\net9.0-windows10.0.26100.0\ref\W7NS.NotificationListener.dll

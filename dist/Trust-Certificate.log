@@ -1,0 +1,45 @@
+**********************
+PowerShell transcript start
+Start time: 20261030185212
+Username: DESKTOP-VN1JHK7\Mouath
+RunAs User: DESKTOP-VN1JHK7\Mouath
+Configuration Name: 
+Machine: DESKTOP-VN1JHK7 (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\scripts\Trust-Certificate-Admin.ps1
+Process ID: 30220
+PSVersion: 7.6.9
+PSEdition: Core
+GitCommitId: 7.6.9
+OS: Microsoft Windows 10.0.26200
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+TrustedPeople "Trusted People"
+Signature matches Public Key
+Certificate "W7NS Local Test" added to store.
+CertUtil: -addstore command completed successfully.
+TrustedPeople "Trusted People"
+================ Certificate 0 ================
+Serial Number: 144eee7c0fa93d9c41f0554fb85941f2
+Issuer: CN=W7NS Local Test
+ NotBefore: 10/30/2026 6:16 PM
+ NotAfter: 10/30/2029 6:26 PM
+Subject: CN=W7NS Local Test
+Signature matches Public Key
+Root Certificate: Subject matches Issuer
+Cert Hash(sha1): b9ddca739d40990728ad21e7dc13df1c6b85d753
+No key provider information
+  Provider = Microsoft Software Key Storage Provider
+  Simple container name: te-f7ceaf29-8c98-4f2f-82fd-dc041c5caa7b
+  Unique container name: af675eb0bfb6649f930290eadda128ca_b6f8d97b-48ca-40a3-887b-20fceec6db36
+  ERROR: missing key association property: CERT_KEY_IDENTIFIER_PROP_ID
+Private key is NOT plain text exportable
+Encryption test passed
+CertUtil: -store command completed successfully.
+**********************
+PowerShell transcript end
+End time: 20261030185213
+**********************

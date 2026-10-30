@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "u36u5a/sP5E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\khgkg\\Documents\\ChatGPT-Workspace\\W7NS\\src\\W7NS.App\\W7NS.App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khgkg\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.87\\microsoft.windows.sdk.net.ref.10.0.26100.87.nupkg.sha512"
+  ],
+  "logs": []
+}

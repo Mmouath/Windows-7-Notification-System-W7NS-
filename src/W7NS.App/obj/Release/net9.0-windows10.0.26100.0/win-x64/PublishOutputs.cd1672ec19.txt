@@ -1,0 +1,9 @@
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.App.exe
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.App.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.App.deps.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.App.runtimeconfig.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.App.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\Microsoft.Windows.SDK.NET.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\WinRT.Runtime.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.NotificationListener.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\package-content\W7NS.NotificationListener.pdb

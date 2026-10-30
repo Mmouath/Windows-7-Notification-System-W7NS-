@@ -1,0 +1,17 @@
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.exe
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.deps.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.runtimeconfig.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\Microsoft.Windows.SDK.NET.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\bin\Release\net9.0-windows10.0.26100.0\win-x64\WinRT.Runtime.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.AssemblyInfoInputs.cache
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.AssemblyInfo.cs
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.csproj.CoreCompileInputs.cache
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Sta.C600F5A0.Up2Date
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\refint\W7NS.Startup.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\W7NS.Startup.genruntimeconfig.cache
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\src\W7NS.Startup\obj\Release\net9.0-windows10.0.26100.0\win-x64\ref\W7NS.Startup.dll

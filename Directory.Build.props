@@ -1,0 +1,3 @@
+<Project>
+  <PropertyGroup><NuGetAudit>false</NuGetAudit><WindowsSdkPackageVersion>10.0.26100.87</WindowsSdkPackageVersion></PropertyGroup>
+</Project>

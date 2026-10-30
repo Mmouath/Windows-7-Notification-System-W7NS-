@@ -1,0 +1,7 @@
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\W7NS.Startup.exe
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\W7NS.Startup.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\W7NS.Startup.deps.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\W7NS.Startup.runtimeconfig.json
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\W7NS.Startup.pdb
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\Microsoft.Windows.SDK.NET.dll
+C:\Users\khgkg\Documents\ChatGPT-Workspace\W7NS\obj\startup-publish\WinRT.Runtime.dll
